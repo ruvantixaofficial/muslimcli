@@ -4,13 +4,16 @@ CLI TypeScript berbahasa Indonesia untuk membaca jadwal sholat per lokasi, Al-Qu
 
 ## Mulai di sini
 
-Diuji dengan Node.js 26 dan npm. Dari direktori repositori:
+Diuji dengan Node.js 26 dan npm. Untuk mencoba jadwal Bandung dari terminal:
 
 ```bash
+git clone https://github.com/ruvantixaofficial/muslimcli.git
+cd muslimcli
 npm ci
 npx tsx prayer.ts --city Bandung --days 1
-npx tsx muslim.ts menu
 ```
+
+Hasilnya memuat koordinat dan zona waktu Bandung, jadwal satu hari dari Subuh sampai Isya, serta arah kiblat. Untuk memilih lokasi atau fitur lain lewat menu bernomor, jalankan `npx tsx muslim.ts menu`.
 
 Perintah jadwal pertama membutuhkan internet. **APK tidak diperlukan untuk jadwal.** Untuk membaca aset bawaan (teks Quran Indonesia/Inggris, dzikir, atau kalender), letakkan salinan APK milik Anda dengan nama `muslim-daily-5-1-8-1-mcd.apk` di samping `muslim.ts`. APK tidak disertakan dan tidak perlu dipasang.
 
@@ -79,6 +82,12 @@ npm run typecheck
 ```
 
 Token tamu, cache respons, dan APK tetap lokal. [Panduan jadwal](PANDUAN_JADWAL.md) mencakup pilihan metode, perbandingan kota, dan penggunaan `prayerTimes()` dari TypeScript.
+
+## Berkontribusi
+
+Jika jadwal untuk suatu daerah tampak keliru, [buka issue](https://github.com/ruvantixaofficial/muslimcli/issues) dengan perintah yang dijalankan, tanggal, nama daerah, dan zona waktu yang ditampilkan. Untuk nama desa yang sama, sertakan kecamatan atau kabupatennya agar hasil pencarian bisa diulang. Tidak perlu membagikan koordinat rumah atau isi `visitor_token.txt`.
+
+Untuk mengusulkan perbaikan kode, jalankan `npm run typecheck`, coba perintah yang terdampak, lalu sertakan contoh hasil sebelum dan sesudah di pull request.
 
 ## Donasi
 
