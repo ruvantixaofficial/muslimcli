@@ -1,0 +1,24 @@
+{
+  "name": "muslimcli",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prayer": "tsx prayer.ts",
+    "compare": "tsx prayer.ts --compare Jakarta,Bandung,Surabaya,Medan,Makassar,Jayapura",
+    "list": "tsx prayer.ts --list",
+    "wilayah": "tsx wilayah.ts",
+    "sync-wilayah": "tsx wilayah.ts sync",
+    "clear-cache": "tsx prayer.ts --clear-cache",
+    "muslim": "tsx muslim.ts",
+    "menu": "tsx muslim.ts menu",
+    "quran": "tsx muslim.ts surah",
+    "dzikir": "tsx muslim.ts dzikir",
+    "kalender": "tsx muslim.ts kalender",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}

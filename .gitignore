@@ -1,0 +1,10 @@
+node_modules/
+visitor_token.txt
+data/cache/
+*.apk
+.env
+.env.*
+# Catatan laboratorium lokal dapat memuat identitas tamu atau respons mentah.
+/analisis/
+/HASIL_UJI_REALTIME.md
+/LAPORAN_ENDPOINT.md

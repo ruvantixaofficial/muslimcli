@@ -1,0 +1,1277 @@
+{
+"source": "open-meteo geocoding",
+"cities": [
+{
+"name": "Banda Aceh",
+"lat": 5.5417,
+"lng": 95.3333,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Aceh"
+},
+{
+"name": "Lhokseumawe",
+"lat": 5.1801,
+"lng": 97.1507,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Aceh"
+},
+{
+"name": "Langsa",
+"lat": 4.4683,
+"lng": 97.9683,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Aceh"
+},
+{
+"name": "Sabang",
+"lat": 5.8897,
+"lng": 95.3164,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Aceh"
+},
+{
+"name": "Meulaboh",
+"lat": 4.144,
+"lng": 96.1266,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Aceh"
+},
+{
+"name": "Medan",
+"lat": 3.5833,
+"lng": 98.6667,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Binjai",
+"lat": 3.6001,
+"lng": 98.4854,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Pematangsiantar",
+"lat": 2.9595,
+"lng": 99.0687,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Tebing Tinggi",
+"lat": -3.5842,
+"lng": 103.0772,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Selatan"
+},
+{
+"name": "Sibolga",
+"lat": 1.7402,
+"lng": 98.7812,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Tanjungbalai",
+"lat": 2.9667,
+"lng": 99.8,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Padangsidimpuan",
+"lat": 1.3795,
+"lng": 99.2715,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Gunungsitoli",
+"lat": 1.2888,
+"lng": 97.6143,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Daerah Tingkat I Sumatera Utara"
+},
+{
+"name": "Padang",
+"lat": -0.9492,
+"lng": 100.3543,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Barat"
+},
+{
+"name": "Bukittinggi",
+"lat": -0.3091,
+"lng": 100.3705,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Barat"
+},
+{
+"name": "Payakumbuh",
+"lat": -0.2159,
+"lng": 100.6334,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Barat"
+},
+{
+"name": "Solok",
+"lat": -0.8006,
+"lng": 100.6571,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Barat"
+},
+{
+"name": "Padang Panjang",
+"lat": 4.0486,
+"lng": 96.2723,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Aceh"
+},
+{
+"name": "Pariaman",
+"lat": -0.619,
+"lng": 100.12,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Barat"
+},
+{
+"name": "Sawahlunto",
+"lat": -0.6748,
+"lng": 100.8071,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Barat"
+},
+{
+"name": "Pekanbaru",
+"lat": 0.5167,
+"lng": 101.4417,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Riau"
+},
+{
+"name": "Dumai",
+"lat": 1.6671,
+"lng": 101.4432,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Riau"
+},
+{
+"name": "Tanjung Pinang",
+"lat": 0.9167,
+"lng": 104.4583,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Kepulauan Riau"
+},
+{
+"name": "Batam",
+"lat": 1.1494,
+"lng": 104.0249,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Riau"
+},
+{
+"name": "Jambi",
+"lat": -1.6,
+"lng": 103.6167,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Jambi"
+},
+{
+"name": "Sungai Penuh",
+"lat": -2.0561,
+"lng": 101.3913,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Jambi"
+},
+{
+"name": "Bengkulu",
+"lat": -3.8004,
+"lng": 102.2655,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Propinsi Bengkulu"
+},
+{
+"name": "Palembang",
+"lat": -2.9167,
+"lng": 104.7458,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Selatan"
+},
+{
+"name": "Prabumulih",
+"lat": -3.4345,
+"lng": 104.2306,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Selatan"
+},
+{
+"name": "Pagar Alam",
+"lat": -4.0251,
+"lng": 103.2469,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Selatan"
+},
+{
+"name": "Lubuklinggau",
+"lat": -3.2945,
+"lng": 102.8614,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Sumatera Selatan"
+},
+{
+"name": "Bandar Lampung",
+"lat": -5.4292,
+"lng": 105.2611,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Lampung"
+},
+{
+"name": "Metro",
+"lat": -5.1131,
+"lng": 105.3067,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Lampung"
+},
+{
+"name": "Jakarta",
+"lat": -6.2146,
+"lng": 106.8451,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jakarta"
+},
+{
+"name": "Jakarta Pusat",
+"lat": -6.1818,
+"lng": 106.8223,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jakarta"
+},
+{
+"name": "Bandung",
+"lat": -6.9222,
+"lng": 107.6069,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Bekasi",
+"lat": -6.2349,
+"lng": 106.9896,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Bogor",
+"lat": -6.5944,
+"lng": 106.7892,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Depok",
+"lat": -6.4,
+"lng": 106.8186,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Cimahi",
+"lat": -6.8722,
+"lng": 107.5425,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Sukabumi",
+"lat": -6.9181,
+"lng": 106.9267,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Tasikmalaya",
+"lat": -7.3274,
+"lng": 108.2207,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Banjar",
+"lat": -7.1955,
+"lng": 107.4313,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Cirebon",
+"lat": -6.7063,
+"lng": 108.557,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Barat"
+},
+{
+"name": "Serang",
+"lat": -6.1153,
+"lng": 106.1542,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Banten"
+},
+{
+"name": "Tangerang",
+"lat": -6.1781,
+"lng": 106.63,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Banten"
+},
+{
+"name": "Tangerang Selatan",
+"lat": -6.2886,
+"lng": 106.7179,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Banten"
+},
+{
+"name": "Cilegon",
+"lat": -6.0144,
+"lng": 106.0542,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Provinsi Banten"
+},
+{
+"name": "Semarang",
+"lat": -6.9931,
+"lng": 110.4208,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Tengah"
+},
+{
+"name": "Surakarta",
+"lat": -7.5561,
+"lng": 110.8317,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Tengah"
+},
+{
+"name": "Magelang",
+"lat": -7.4706,
+"lng": 110.2178,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Tengah"
+},
+{
+"name": "Salatiga",
+"lat": -7.3319,
+"lng": 110.4928,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Tengah"
+},
+{
+"name": "Pekalongan",
+"lat": -6.8886,
+"lng": 109.6753,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Tengah"
+},
+{
+"name": "Tegal",
+"lat": -6.8694,
+"lng": 109.1402,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Tengah"
+},
+{
+"name": "Yogyakarta",
+"lat": -7.8014,
+"lng": 110.3647,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Yogyakarta"
+},
+{
+"name": "Surabaya",
+"lat": -7.2492,
+"lng": 112.7508,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Malang",
+"lat": -7.9797,
+"lng": 112.6304,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Batu",
+"lat": -7.87,
+"lng": 112.5283,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Kediri",
+"lat": -7.8167,
+"lng": 112.0167,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Blitar",
+"lat": -8.0983,
+"lng": 112.1681,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Madiun",
+"lat": -7.6298,
+"lng": 111.5239,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Mojokerto",
+"lat": -7.4664,
+"lng": 112.4338,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Pasuruan",
+"lat": -7.6453,
+"lng": 112.9075,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Probolinggo",
+"lat": -7.7543,
+"lng": 113.2159,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Jawa Timur"
+},
+{
+"name": "Pontianak",
+"lat": -0.0319,
+"lng": 109.325,
+"tz": "Asia/Pontianak",
+"country": "ID",
+"admin1": "Kalimantan Barat"
+},
+{
+"name": "Singkawang",
+"lat": 0.9093,
+"lng": 108.9846,
+"tz": "Asia/Pontianak",
+"country": "ID",
+"admin1": "Kalimantan Barat"
+},
+{
+"name": "Banjarmasin",
+"lat": -3.3199,
+"lng": 114.5907,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Kalimantan Selatan"
+},
+{
+"name": "Banjarbaru",
+"lat": -3.4406,
+"lng": 114.8365,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Kalimantan Selatan"
+},
+{
+"name": "Samarinda",
+"lat": -0.4917,
+"lng": 117.1458,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Kalimantan Timur"
+},
+{
+"name": "Balikpapan",
+"lat": -1.2675,
+"lng": 116.8289,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Kalimantan Timur"
+},
+{
+"name": "Bontang",
+"lat": 0.1324,
+"lng": 117.4854,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Kalimantan Timur"
+},
+{
+"name": "Tarakan",
+"lat": 3.3133,
+"lng": 117.5915,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Kalimantan Utara"
+},
+{
+"name": "Manado",
+"lat": 1.4822,
+"lng": 124.8489,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Utara"
+},
+{
+"name": "Bitung",
+"lat": 1.4406,
+"lng": 125.1282,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Utara"
+},
+{
+"name": "Tomohon",
+"lat": 1.3168,
+"lng": 124.8038,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Utara"
+},
+{
+"name": "Kotamobagu",
+"lat": 0.7419,
+"lng": 124.3121,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Utara"
+},
+{
+"name": "Gorontalo",
+"lat": 0.5375,
+"lng": 123.0625,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Propinsi Gorontalo"
+},
+{
+"name": "Palu",
+"lat": -0.9083,
+"lng": 119.8708,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Tengah"
+},
+{
+"name": "Mamuju",
+"lat": -2.6806,
+"lng": 118.8861,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Provinsi Sulawesi Barat"
+},
+{
+"name": "Makassar",
+"lat": -5.1486,
+"lng": 119.4319,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Selatan"
+},
+{
+"name": "Parepare",
+"lat": -4.0135,
+"lng": 119.6255,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Selatan"
+},
+{
+"name": "Palopo",
+"lat": -2.9925,
+"lng": 120.1969,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Selatan"
+},
+{
+"name": "Kendari",
+"lat": -3.9778,
+"lng": 122.5151,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Provinsi Sulawesi Tenggara"
+},
+{
+"name": "Baubau",
+"lat": -5.4633,
+"lng": 122.6024,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Provinsi Sulawesi Tenggara"
+},
+{
+"name": "Ambon",
+"lat": -3.6958,
+"lng": 128.1833,
+"tz": "Asia/Jayapura",
+"country": "ID",
+"admin1": "Provinsi Maluku"
+},
+{
+"name": "Tual",
+"lat": -5.6288,
+"lng": 132.7523,
+"tz": "Asia/Jayapura",
+"country": "ID",
+"admin1": "Provinsi Maluku"
+},
+{
+"name": "Ternate",
+"lat": 0.7906,
+"lng": 127.3842,
+"tz": "Asia/Jayapura",
+"country": "ID",
+"admin1": "Provinsi Maluku Utara"
+},
+{
+"name": "Tidore",
+"lat": 3.6074,
+"lng": 125.5072,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Sulawesi Utara"
+},
+{
+"name": "Jayapura",
+"lat": -2.5337,
+"lng": 140.7181,
+"tz": "Asia/Jayapura",
+"country": "ID",
+"admin1": "Papua"
+},
+{
+"name": "Manokwari",
+"lat": -0.8629,
+"lng": 134.064,
+"tz": "Asia/Jayapura",
+"country": "ID",
+"admin1": "Provinsi Papua Barat"
+},
+{
+"name": "Sorong",
+"lat": -0.8796,
+"lng": 131.2611,
+"tz": "Asia/Jayapura",
+"country": "ID",
+"admin1": "Papua Barat Daya"
+},
+{
+"name": "Denpasar",
+"lat": -8.65,
+"lng": 115.2167,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Provinsi Bali"
+},
+{
+"name": "Mataram",
+"lat": -8.5833,
+"lng": 116.1167,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Propinsi Nusa Tenggara Barat"
+},
+{
+"name": "Bima",
+"lat": -8.4601,
+"lng": 118.7267,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Propinsi Nusa Tenggara Barat"
+},
+{
+"name": "Kupang",
+"lat": -10.1708,
+"lng": 123.6069,
+"tz": "Asia/Makassar",
+"country": "ID",
+"admin1": "Daerah Tingkat I Nusa Tenggara Timur"
+},
+{
+"name": "Kuala Lumpur",
+"lat": 3.1412,
+"lng": 101.6865,
+"tz": "Asia/Kuala_Lumpur",
+"country": "MY",
+"admin1": "Kuala Lumpur"
+},
+{
+"name": "Singapore",
+"lat": 1.2897,
+"lng": 103.8501,
+"tz": "Asia/Singapore",
+"country": "SG",
+"admin1": ""
+},
+{
+"name": "Bandar Seri Begawan",
+"lat": 4.8903,
+"lng": 114.9401,
+"tz": "Asia/Brunei",
+"country": "BN",
+"admin1": "Daerah Brunei-Muara"
+},
+{
+"name": "Bangkok",
+"lat": 13.754,
+"lng": 100.5014,
+"tz": "Asia/Bangkok",
+"country": "TH",
+"admin1": "Bangkok"
+},
+{
+"name": "Manila",
+"lat": 14.6042,
+"lng": 120.9822,
+"tz": "Asia/Manila",
+"country": "PH",
+"admin1": "National Capital Region"
+},
+{
+"name": "Hanoi",
+"lat": 21.0245,
+"lng": 105.8412,
+"tz": "Asia/Bangkok",
+"country": "VN",
+"admin1": "Hanoi"
+},
+{
+"name": "Phnom Penh",
+"lat": 11.5625,
+"lng": 104.916,
+"tz": "Asia/Phnom_Penh",
+"country": "KH",
+"admin1": "Phnom Penh"
+},
+{
+"name": "Yangon",
+"lat": 16.8053,
+"lng": 96.1561,
+"tz": "Asia/Yangon",
+"country": "MM",
+"admin1": "Region Yangon"
+},
+{
+"name": "Makkah",
+"lat": 21.4266,
+"lng": 39.8256,
+"tz": "Asia/Riyadh",
+"country": "SA",
+"admin1": "Mecca Region"
+},
+{
+"name": "Madinah",
+"lat": 24.4686,
+"lng": 39.6142,
+"tz": "Asia/Riyadh",
+"country": "SA",
+"admin1": "Medina Region"
+},
+{
+"name": "Riyadh",
+"lat": 24.6877,
+"lng": 46.7219,
+"tz": "Asia/Riyadh",
+"country": "SA",
+"admin1": "Provinsi Riyadh"
+},
+{
+"name": "Jeddah",
+"lat": 21.4901,
+"lng": 39.1862,
+"tz": "Asia/Riyadh",
+"country": "SA",
+"admin1": "Mecca Region"
+},
+{
+"name": "Dubai",
+"lat": 25.0772,
+"lng": 55.3093,
+"tz": "Asia/Dubai",
+"country": "AE",
+"admin1": "Dubai"
+},
+{
+"name": "Abu Dhabi",
+"lat": 24.4512,
+"lng": 54.397,
+"tz": "Asia/Dubai",
+"country": "AE",
+"admin1": "Abu Dhabi Emirate"
+},
+{
+"name": "Doha",
+"lat": 25.2855,
+"lng": 51.531,
+"tz": "Asia/Qatar",
+"country": "QA",
+"admin1": "Baladīyat ad Dawḩah"
+},
+{
+"name": "Kuwait City",
+"lat": 29.367,
+"lng": 47.9743,
+"tz": "Asia/Kuwait",
+"country": "KW",
+"admin1": "Al Asimah Governorate"
+},
+{
+"name": "Manama",
+"lat": 26.2279,
+"lng": 50.5857,
+"tz": "Asia/Bahrain",
+"country": "BH",
+"admin1": "Kegubernuran Ibu Kota"
+},
+{
+"name": "Muscat",
+"lat": 23.5841,
+"lng": 58.4078,
+"tz": "Asia/Muscat",
+"country": "OM",
+"admin1": "Kegubernuran Muskat"
+},
+{
+"name": "Amman",
+"lat": 31.9552,
+"lng": 35.945,
+"tz": "Asia/Amman",
+"country": "JO",
+"admin1": "Kegubernuran Amman"
+},
+{
+"name": "Beirut",
+"lat": 33.8933,
+"lng": 35.5016,
+"tz": "Asia/Beirut",
+"country": "LB",
+"admin1": "Beyrouth"
+},
+{
+"name": "Damaskus",
+"lat": 33.5102,
+"lng": 36.2913,
+"tz": "Asia/Damascus",
+"country": "SY",
+"admin1": "Kegubernuran Damaskus"
+},
+{
+"name": "Baghdad",
+"lat": 33.3406,
+"lng": 44.4009,
+"tz": "Asia/Baghdad",
+"country": "IQ",
+"admin1": "Kegubernuran Bagdad"
+},
+{
+"name": "Tehran",
+"lat": 35.6944,
+"lng": 51.4215,
+"tz": "Asia/Tehran",
+"country": "IR",
+"admin1": "Provinsi Tehran"
+},
+{
+"name": "Kairo",
+"lat": 30.0626,
+"lng": 31.2497,
+"tz": "Africa/Cairo",
+"country": "EG",
+"admin1": "Kegubernuran Kairo"
+},
+{
+"name": "Istanbul",
+"lat": 41.0138,
+"lng": 28.9497,
+"tz": "Europe/Istanbul",
+"country": "TR",
+"admin1": "Provinsi İstanbul"
+},
+{
+"name": "Ankara",
+"lat": 39.9199,
+"lng": 32.8543,
+"tz": "Europe/Istanbul",
+"country": "TR",
+"admin1": "Provinsi Ankara"
+},
+{
+"name": "London",
+"lat": 51.5085,
+"lng": -0.1257,
+"tz": "Europe/London",
+"country": "GB",
+"admin1": "Inggris"
+},
+{
+"name": "Paris",
+"lat": 48.8534,
+"lng": 2.3488,
+"tz": "Europe/Paris",
+"country": "FR",
+"admin1": "Île-de-France"
+},
+{
+"name": "Berlin",
+"lat": 52.5244,
+"lng": 13.4105,
+"tz": "Europe/Berlin",
+"country": "DE",
+"admin1": "Land Berlin"
+},
+{
+"name": "Amsterdam",
+"lat": 52.374,
+"lng": 4.8897,
+"tz": "Europe/Amsterdam",
+"country": "NL",
+"admin1": "Holland Utara"
+},
+{
+"name": "Brussels",
+"lat": 50.8505,
+"lng": 4.3488,
+"tz": "Europe/Brussels",
+"country": "BE",
+"admin1": "Daerah Ibu Kota Brussel"
+},
+{
+"name": "Roma",
+"lat": 41.8919,
+"lng": 12.5113,
+"tz": "Europe/Rome",
+"country": "IT",
+"admin1": "Latium"
+},
+{
+"name": "Madrid",
+"lat": 40.4165,
+"lng": -3.7026,
+"tz": "Europe/Madrid",
+"country": "ES",
+"admin1": "Madrid"
+},
+{
+"name": "Moscow",
+"lat": 55.752,
+"lng": 37.6178,
+"tz": "Europe/Moscow",
+"country": "RU",
+"admin1": "Moskva"
+},
+{
+"name": "New York",
+"lat": 40.7143,
+"lng": -74.006,
+"tz": "America/New_York",
+"country": "US",
+"admin1": "New York"
+},
+{
+"name": "Toronto",
+"lat": 43.7064,
+"lng": -79.3986,
+"tz": "America/Toronto",
+"country": "CA",
+"admin1": "Ontario"
+},
+{
+"name": "Chicago",
+"lat": 41.85,
+"lng": -87.65,
+"tz": "America/Chicago",
+"country": "US",
+"admin1": "Illinois"
+},
+{
+"name": "Los Angeles",
+"lat": 34.0522,
+"lng": -118.2437,
+"tz": "America/Los_Angeles",
+"country": "US",
+"admin1": "California"
+},
+{
+"name": "Sydney",
+"lat": -33.8678,
+"lng": 151.2073,
+"tz": "Australia/Sydney",
+"country": "AU",
+"admin1": "New South Wales"
+},
+{
+"name": "Melbourne",
+"lat": -37.814,
+"lng": 144.9633,
+"tz": "Australia/Melbourne",
+"country": "AU",
+"admin1": "Victoria"
+},
+{
+"name": "Tokyo",
+"lat": 35.6895,
+"lng": 139.6917,
+"tz": "Asia/Tokyo",
+"country": "JP",
+"admin1": "Prefektur Tokyo"
+},
+{
+"name": "Seoul",
+"lat": 37.566,
+"lng": 126.9784,
+"tz": "Asia/Seoul",
+"country": "KR",
+"admin1": "Seoul"
+},
+{
+"name": "Beijing",
+"lat": 39.9075,
+"lng": 116.3972,
+"tz": "Asia/Shanghai",
+"country": "CN",
+"admin1": "Beijing Shi"
+},
+{
+"name": "Shanghai",
+"lat": 31.2222,
+"lng": 121.4581,
+"tz": "Asia/Shanghai",
+"country": "CN",
+"admin1": "Shanghai Shi"
+},
+{
+"name": "Hong Kong",
+"lat": 22.2783,
+"lng": 114.1747,
+"tz": "Asia/Hong_Kong",
+"country": "HK",
+"admin1": ""
+},
+{
+"name": "Karachi",
+"lat": 24.8608,
+"lng": 67.0104,
+"tz": "Asia/Karachi",
+"country": "PK",
+"admin1": "Sindh"
+},
+{
+"name": "Lahore",
+"lat": 31.558,
+"lng": 74.3507,
+"tz": "Asia/Karachi",
+"country": "PK",
+"admin1": "Punjab"
+},
+{
+"name": "Islamabad",
+"lat": 33.7215,
+"lng": 73.0433,
+"tz": "Asia/Karachi",
+"country": "PK",
+"admin1": "Wilayah Ibu Kota Islamabad"
+},
+{
+"name": "Dhaka",
+"lat": 23.7104,
+"lng": 90.4074,
+"tz": "Asia/Dhaka",
+"country": "BD",
+"admin1": "Divisi Dhaka"
+},
+{
+"name": "Delhi",
+"lat": 28.6519,
+"lng": 77.2315,
+"tz": "Asia/Kolkata",
+"country": "IN",
+"admin1": "National Capital Territory of Delhi"
+},
+{
+"name": "Mumbai",
+"lat": 19.0728,
+"lng": 72.8826,
+"tz": "Asia/Kolkata",
+"country": "IN",
+"admin1": "State of Mahārāshtra"
+},
+{
+"name": "Hyderabad",
+"lat": 17.384,
+"lng": 78.4564,
+"tz": "Asia/Kolkata",
+"country": "IN",
+"admin1": "State of Telangāna"
+},
+{
+"name": "Colombo",
+"lat": 6.9355,
+"lng": 79.8487,
+"tz": "Asia/Colombo",
+"country": "LK",
+"admin1": "Provinsi Barat"
+},
+{
+"name": "Kathmandu",
+"lat": 27.7017,
+"lng": 85.3206,
+"tz": "Asia/Kathmandu",
+"country": "NP",
+"admin1": "Bagmati Province"
+},
+{
+"name": "Johannesburg",
+"lat": -26.2023,
+"lng": 28.0436,
+"tz": "Africa/Johannesburg",
+"country": "ZA",
+"admin1": "Gauteng"
+},
+{
+"name": "Cape Town",
+"lat": -33.9258,
+"lng": 18.4232,
+"tz": "Africa/Johannesburg",
+"country": "ZA",
+"admin1": "Western Cape"
+},
+{
+"name": "Lagos",
+"lat": 6.4541,
+"lng": 3.3947,
+"tz": "Africa/Lagos",
+"country": "NG",
+"admin1": "Lagos"
+},
+{
+"name": "Nairobi",
+"lat": -1.2833,
+"lng": 36.8167,
+"tz": "Africa/Nairobi",
+"country": "KE",
+"admin1": "Nairobi County"
+},
+{
+"name": "Pangkal Pinang",
+"lat": -2.1316,
+"lng": 106.1169,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Kepulauan Bangka Belitung"
+},
+{
+"name": "Jakarta Utara",
+"lat": -6.1214,
+"lng": 106.7741,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "DKI Jakarta"
+},
+{
+"name": "Jakarta Barat",
+"lat": -6.1683,
+"lng": 106.7588,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "DKI Jakarta"
+},
+{
+"name": "Jakarta Timur",
+"lat": -6.225,
+"lng": 106.9004,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "DKI Jakarta"
+},
+{
+"name": "Jakarta Selatan",
+"lat": -6.2615,
+"lng": 106.8106,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "DKI Jakarta"
+},
+{
+"name": "Palangka Raya",
+"lat": -2.208,
+"lng": 113.9165,
+"tz": "Asia/Jakarta",
+"country": "ID",
+"admin1": "Kalimantan Tengah"
+}
+]
+}
