@@ -7,7 +7,7 @@
 
 **muslimcli** membantu kamu mencari jadwal sholat hingga tingkat desa, membandingkan waktu antarwilayah, dan melihat arah kiblat tanpa HP, emulator, atau login pribadi. Gunakan menu interaktif untuk membaca surah, memilih qari, atau membuka dzikir dan kalender. Untuk bot dan dashboard, jadwal juga tersedia sebagai JSON dan fungsi TypeScript.
 
-[Instalasi](#instalasi) · [Jadwal](#jadwal-sholat-dan-arah-kiblat) · [JSON](#contoh-hasil-json) · [Al-Quran](#al-quran-dan-audio-per-ayat) · [Dzikir](#dzikir-doa-dan-kalender) · [API](#hasil-reverse-engineering) · [Perintah](#referensi-perintah) · [FAQ](#jika-terjadi-kendala) · [Pengembang](#untuk-pengembang)
+[Instalasi](#instalasi) · [Jadwal](#jadwal-sholat-dan-arah-kiblat) · [JSON](#contoh-hasil-json) · [Al-Quran](#al-quran-dan-audio-per-ayat) · [Dzikir](#dzikir-doa-dan-kalender) · [API](#hasil-reverse-engineering) · [Perintah](#referensi-perintah) · [FAQ](#jika-terjadi-kendala) · [Pengembang](#untuk-pengembang) · [Komunitas](#komunitas-ruvantixa) · [Donasi](#donasi)
 
 > Proyek komunitas Ruvantixa berdasarkan *reverse engineering* Muslim Daily. Proyek ini tidak berafiliasi dengan Muslim Daily atau Kementerian Agama RI. Hasil dan ketersediaan layanan dapat berubah mengikuti aplikasi sumber.
 
@@ -351,7 +351,12 @@ Untuk mengusulkan perbaikan kode, jalankan `npm run typecheck`, coba perintah ya
 
 ## Komunitas Ruvantixa
 
-Diskusikan penggunaan CLI dan ide integrasi di [Telegram Ruvantixa Community](https://t.me/RuvantixaCommunity). Untuk masalah yang bisa diulang, gunakan [GitHub Issues](https://github.com/ruvantixaofficial/muslimcli/issues) agar hasil pemeriksaannya mudah ditemukan.
+Gabung untuk bertanya tentang `muslimcli`, berbagi contoh penggunaan, atau mendiskusikan ide integrasi.
+
+- Grup Telegram: [Ruvantixa Community](https://t.me/RuvantixaCommunity)
+- Telegram pengelola: [@ruvantixa](https://t.me/ruvantixa)
+- WhatsApp: [085861729278](https://wa.me/6285861729278)
+- Laporan bug dan usulan fitur: [GitHub Issues](https://github.com/ruvantixaofficial/muslimcli/issues)
 
 ## Donasi
 
